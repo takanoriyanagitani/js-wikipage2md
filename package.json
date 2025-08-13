@@ -1,0 +1,16 @@
+{
+  "name": "js-wikipage2md",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "wtf_wikipedia": "^10.4.0",
+    "wtf-plugin-markdown": "^1.0.1"
+  }
+}
